@@ -1,6 +1,6 @@
 # Welcome to Charlie's CCC-410: Capstone Design wiki!
 
-Sorting Legos with Neural Network (topic introduction)
+[Lego Neural Network Sorter Overview](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sorting-Lego-with-a-Neural-Network-(Idea))
 
 [MindMup JPG](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/LEGOMLIDMAP.jpg)
 
