@@ -7,3 +7,5 @@
 | |  This has valuable information on CUDA toolkit, allowing me to run intensive ML programs on a faster GPU. |
 | [3](references#3) | [Kunduracıoğlu, İsmail. "Examining the Interface of Lego Mindstorms Ev3 Robot Programming." Journal of Educational Technology and Online Learning 1.1 (2018): 28-46. ProQuest. Web. 13 Sep. 2020.](https://search-proquest-com.cobalt.champlain.edu/central/docview/2259387351/FBFA4BF8787B4099PQ/1?accountid=40345) 
 | | This has solid documentation for the Mindstorms EV3 which I may purchase for it's sensors and motors.  |
+| [4](references#3) | [Tensorflow2-GPU (Nvidia) + Ubuntu 18.04 + Anaconda + Jupyter](https://elephantscale.com/tutorials/tensorflow2-gpu-nvidia-ubuntu-18-04-anaconda-jupyter-setup-guide/) 
+| | This is a good starter installation guide for getting all of the software I will use on Ubuntu 18.04 LTS  |
