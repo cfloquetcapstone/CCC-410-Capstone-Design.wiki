@@ -1,11 +1,11 @@
 
 | | Citation |
 | -- | -- |
-| [1](references#1) | [Karim, Rezaul. TensorFlow: Powerful Predictive Analytics with TensorFlow. [Electronic Resource]. 1st edition, Packt Publishing, 2018. EBSCOhost (search.ebscohost.com/login.aspx?direct=true&db=cat08107a&AN=cclc.b1918549&site=eds-live&scope=site.).
-|  | This is a helpful and comprehensive book on the general use of GNS3 |
-| [2](references#2) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
-| |  This text has numerous case studies on building simulated networks |
-| [3](references#3) | GNS3 Security, GNS3 documentation. (n.d.). Retrieved August 28, 2020, from https://mother.github.io/docs/using-gns3/administration/gns3-securityf. 
-| | GNS3 Documentation on security issues and mitigation measures for GNS3 |
+| [1](references#1) | [Karim, Rezaul. TensorFlow: Powerful Predictive Analytics with TensorFlow. [Electronic Resource]. 1st edition, Packt Publishing, 2018.](http://eds.a.ebscohost.com.cobalt.champlain.edu/eds/detail/detail?vid=3&sid=c073ca9b-fac1-48db-a2c9-61ea8dffe38b%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#)
+|  | This goes into extensive detail about how TensorFlow works, which is an open source machine learning program developed by the Google Brain team.|
+| [2](references#2) | [[Weston, Nathan. Learning CUDA 10 Programming. [Electronic Resource]. 1st edition, Packt Publishing, 2019.](http://eds.a.ebscohost.com.cobalt.champlain.edu/eds/detail/detail?vid=5&sid=c073ca9b-fac1-48db-a2c9-61ea8dffe38b%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1991547&db=cat08107a)
+| |  This has valuable information on CUDA toolkit, allowing me to run intensive ML programs on a faster GPU. |
+| [3](references#3) | [Weston, Nathan. Learning CUDA 10 Programming. [Electronic Resource]. 1st edition, Packt Publishing, 2019.](http://eds.a.ebscohost.com.cobalt.champlain.edu/eds/detail/detail?vid=5&sid=c073ca9b-fac1-48db-a2c9-61ea8dffe38b%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1991547&db=cat08107a) 
+| | This has solid documentation for the Mindstorms EV3 which I may purchase for it's sensors and motors.  |
 | [4](references#4) | 
 | |
