@@ -7,3 +7,5 @@
 [MindMup Outline](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/LEGOMLIDoutline.docx)
 
 [Project 1 Outline](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1-Outline)
+
+[Project 1 - Tower Build](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1---Tower-Build)
