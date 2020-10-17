@@ -29,7 +29,11 @@
     `libnvinfer-dev=6.0.1-1+cuda10.1 \`\
     `libnvinfer-plugin6=6.0.1-1+cuda10.1`
 
-## Freeze CUDA to prevent us losing our precious supported version:\
+### Freeze CUDA to prevent us losing our precious supported version, and add line to BASHRC. 
 `sudo apt-mark hold cuda-10.1`\
 `sudo apt-mark hold cuda`\
-`sudo apt-mark showhold`
+`sudo apt-mark showhold`\
+`echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/extras/CUPTI/lib64" > $HOME/.bashrc`
+* After adding that line to .bashrc, you'll need to reboot the machine for the changes to take effect. 
+
+##
