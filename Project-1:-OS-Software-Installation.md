@@ -40,7 +40,7 @@
 `nvidia-smi `\
 `nvcc --version`
 
-## Installing Anaconda:
+## Installing Anaconda & Creating Environment:
 ### We need to create a programming environment where we can execute commands to be run on our GPU.
 * We will use the 'conda create' function and name the environment 'tf-gpu' using our installed python 3.7 package. \
 `$ conda create --name tf-gpu python=3.7`
@@ -48,3 +48,11 @@
 `$ conda activate tf-gpu`
 * Once we have activated the environment, the prompt will change to (tf-gpu) as below\
 `(tf-gpu) user@host:~ >`
+
+## Installing Tensorflow & Jupyter
+* If you aren't already in your tf-gpu environment, enter it by issuing the following command:\
+`$ conda activate tf-gpu`
+* Now that we are in the activated environment, we need to install our machine learning toolkits:\
+`$ conda install -y numpy pandas matplotlib seaborn scikit-learn scipy jupyterlab`
+* Now finally we can install Tensorflow:\
+`$ conda install -y tensorflow-gpu`
