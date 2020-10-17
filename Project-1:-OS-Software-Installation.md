@@ -49,10 +49,21 @@
 * Once we have activated the environment, the prompt will change to (tf-gpu) as below\
 `(tf-gpu) user@host:~ >`
 
-## Installing Tensorflow & Jupyter
+### Installing Tensorflow & Jupyter
 * If you aren't already in your tf-gpu environment, enter it by issuing the following command:\
 `$ conda activate tf-gpu`
 * Now that we are in the activated environment, we need to install our machine learning toolkits:\
 `$ conda install -y numpy pandas matplotlib seaborn scikit-learn scipy jupyterlab`
 * Now finally we can install Tensorflow:\
 `$ conda install -y tensorflow-gpu`
+
+## Testing Tensorflow Package and Anaconda Environment:
+* First we need to make sure we are in the right environment:\
+`$ conda activate tf-gpu`
+* Now we are going to start our python terminal prior to importing tensorflow:\
+`$ python`
+* Now we test our installation by typing the following commands:
+`>> import tensorflow as tf`\
+`>> tf.__version__`\
+* The second command should return a decimal value (in my case it was 2.1.0 which it the version we are hoping to maintain
+* If you receive no errors from either of those commands than the installation was successful and you're ready to move on!
