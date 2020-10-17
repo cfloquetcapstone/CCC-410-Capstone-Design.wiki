@@ -62,8 +62,8 @@
 `$ conda activate tf-gpu`
 * Now we are going to start our python terminal prior to importing tensorflow:\
 `$ python`
-* Now we test our installation by typing the following commands:
+* Now we test our installation by typing the following commands:\
 `>> import tensorflow as tf`\
-`>> tf.__version__`\
+`>> tf.__version__`
 * The second command should return a decimal value (in my case it was 2.1.0 which it the version we are hoping to maintain
 * If you receive no errors from either of those commands than the installation was successful and you're ready to move on!
