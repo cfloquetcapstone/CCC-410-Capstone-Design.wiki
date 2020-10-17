@@ -36,4 +36,15 @@
 `echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/extras/CUPTI/lib64" > $HOME/.bashrc`
 * After adding that line to .bashrc, you'll need to reboot the machine for the changes to take effect. 
 
-##
+### After reboot, run the following commands to verify your NVIDIA GPU is accessible, and at the correct version:
+`nvidia-smi `\
+`nvcc --version`
+
+## Installing Anaconda:
+### We need to create a programming environment where we can execute commands to be run on our GPU.
+* We will use the 'conda create' function and name the environment 'tf-gpu' using our installed python 3.7 package. \
+`$ conda create --name tf-gpu python=3.7`
+* Now activate the environment we just created (tf-gpu)\
+`$ conda activate tf-gpu`
+* Once we have activated the environment, the prompt will change to (tf-gpu) as below\
+`(tf-gpu) user@host:~ >`
