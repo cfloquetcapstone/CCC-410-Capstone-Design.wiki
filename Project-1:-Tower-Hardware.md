@@ -26,6 +26,6 @@
 
 ## ASUS z270 Motherboard
 ### Refurbished, cheap motherboard that will get the job done and is compatible with all of my other hardware. 
-![ASUS Motherboard](https://cdna.pcpartpicker.com/static/forever/images/product/7e71187fad4487da064d8a64aecd9cd3.256p.jpg)
+![ASUS Motherboard](https://images-na.ssl-images-amazon.com/images/I/711e9KsFKpL._AC_SL1000_.jpg)
 
 
