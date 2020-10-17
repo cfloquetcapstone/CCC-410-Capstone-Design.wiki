@@ -12,10 +12,13 @@
 ### Relatively cheap but powerful processor that is extremely reliable and I have a good history with. 
 ![Intel i5](https://mos.pcgamebenchmark.com/img/product/intel-core-i5-2320/intel-core-i5-2320-0.jpg)
 
-
 ## Thermaltake Smart 750W Bronze Power Supply
 ### From the start I wanted this build to be modular, and easily upgradeable as new hardware comes out. This is largely because I’m constrained on budget right now, but once I have the funds to get a more powerful GPU I won’t have to buy a new power supply or other hardware to match it. 
 ![Thermaltake Powersupply](https://images-na.ssl-images-amazon.com/images/I/91Fvhn6mdtL._AC_SL1500_.jpg)
+
+## RipJaws DDR4 RAM (2x8gb)
+![RipJaws DDR4](https://images-na.ssl-images-amazon.com/images/I/51wYB5glC7L._AC_SL1100_.jpg)
+### I may upgrade this at some point, but for now I think this should be adequate for the scope of this project. 
 
 
 
