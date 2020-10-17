@@ -20,10 +20,12 @@
 ### I may upgrade this at some point, but for now I think this should be adequate for the scope of this project. 
 ![RipJaws DDR4](https://images-na.ssl-images-amazon.com/images/I/51wYB5glC7L._AC_SL1100_.jpg)
 
-
 ## SanDisk 240gb SSD 
 ### Fast reliable SSD that does not have overwhelming storage capacity, but has plenty for this project. 
 ![SanDisk SSD](https://i5.walmartimages.com/asr/1c83c053-6fdf-4469-9d86-9f5c5b7c16ca_1.796a2d227a95fe2afc84e5d85c0cadd1.jpeg)
 
+## ASUS z270 Motherboard
+### Refurbished, cheap motherboard that will get the job done and is compatible with all of my other hardware. 
+![ASUS Motherboard](https://cdna.pcpartpicker.com/static/forever/images/product/7e71187fad4487da064d8a64aecd9cd3.256p.jpg)
 
 
