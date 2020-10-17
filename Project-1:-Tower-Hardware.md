@@ -20,7 +20,8 @@
 ![RipJaws DDR4](https://images-na.ssl-images-amazon.com/images/I/51wYB5glC7L._AC_SL1100_.jpg)
 ### I may upgrade this at some point, but for now I think this should be adequate for the scope of this project. 
 
-
-
+## SanDisk 240gb SSD 
+![SanDisk SSD](https://i5.walmartimages.com/asr/1c83c053-6fdf-4469-9d86-9f5c5b7c16ca_1.796a2d227a95fe2afc84e5d85c0cadd1.jpeg)
+### Fast reliable SSD that does not have overwhelming storage capacity, but has plenty for this project. 
 
 
