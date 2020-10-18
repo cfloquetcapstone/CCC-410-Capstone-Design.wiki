@@ -5,7 +5,7 @@
 * Identify parts needed to build a PC capable of building complex neural networks. 
 * Order PC parts on budget, while ensuring compatibility between these different parts. 
 * Physically build the PC from the ordered hardware, and boot into a Linux OS known as Ubuntu Desktop to use as the host OS. 
-* Install Anaconda, CUDA-toolkit, Python, etc.
+* Install Anaconda, CUDA-toolkit, Python, TensorFlow on host OS
 
 ## References:
 
