@@ -8,4 +8,4 @@
 
 [Project 1 - Outcomes](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1:-Outcomes)
 
-[Project 1 - Demonstration](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1:-Demonstration)
+[Project 1 - Presentation Video](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1:-Presentation-Video)
