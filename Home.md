@@ -1,6 +1,6 @@
-# Welcome to Charlie's CCC-410: Capstone Design wiki!
+# Welcome to Charlie's CCC-410: LEGO MLID  Project Wiki!
 
-[Lego Neural Network Sorter Overview](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sorting-Lego-with-a-Neural-Network-(Idea))
+[Lego MLID (Machine Learning Identification) Overview](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sorting-Lego-with-a-Neural-Network-(Idea))
 
 [MindMup JPG](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/LEGOMLIDMAP.jpg)
 
