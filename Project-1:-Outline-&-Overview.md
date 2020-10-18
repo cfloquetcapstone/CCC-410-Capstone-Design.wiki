@@ -9,8 +9,10 @@
 
 ## References:
 
+* Maniyam, Sujee. “Tensorflow-GPU (Nvidia) + Ubuntu 18.04 + Anaconda + Jupyter - Setup Guide.” Elephant Scale, 21 May 2020, elephantscale.com/tutorials/tensorflow2-gpu-nvidia-ubuntu-18-04-anaconda-jupyter-setup-guide/.
+
 * Nvidia Accelerated Computing. (2019). Deep Learning Frameworks Documentation. Retrieved August 25, 2019, from https://docs.nvidia.com/deeplearning/frameworks/tf-trt-user-guide/index.html#using-frozengraph
 
 * Tensorflow. (2019). How to Retrain an Image Classifier for New Categories | TensorFlow Hub. Retrieved August 25, 2019, from https://www.tensorflow.org/hub/tutorials/image_retraining
 
-* Maniyam, Sujee. “Tensorflow-GPU (Nvidia) + Ubuntu 18.04 + Anaconda + Jupyter - Setup Guide.” Elephant Scale, 21 May 2020, elephantscale.com/tutorials/tensorflow2-gpu-nvidia-ubuntu-18-04-anaconda-jupyter-setup-guide/.
+
