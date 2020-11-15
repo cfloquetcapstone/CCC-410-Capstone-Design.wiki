@@ -8,9 +8,8 @@
 * Software installation requisites and sources are always changing, and for this reason I would be wary of using the specific syntax I used, but for documentations' sake I've included the exact syntax I used to install these packages (most of it was simply installed using the default apt-get method or via pip). \
 `(base) user@hostname:~$ conda activate preproc`\
 `(preproc) user@hostname:~$ pip install -U scikit-learn`\
-`(preproc) user@hostname:~$ pip install numpy scipy job lib matplotlib scikit-image pandas`\
+`(preproc) user@hostname:~$ pip install numpy scipy job lib matplotlib scikit-image pandas opencv-python`\
 `(preproc) user@hostname:~$ sudo apt-get install -y python-tqdm`\
-`(preproc) user@hostname:~$ sudo apt-get install -y python-opencv`\
 
 ## Verifying Successful Software Installation:
 * We are able to verify the successful installation by importing modules from these libraries in a basic python script, which will act as the starter for our Preprocessing Script:\
