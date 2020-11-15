@@ -5,4 +5,12 @@
 `(base) user@hostname:~$ conda create -n preproc python=3.6`
 * Now that we've created our environment with a suitable version of Python, we are able to enter the conda environment we created using the following command:\
 `(base) user@hostname:~$ conda activate preproc`
-* Software installation parameters are always changing, and for this reason I won't include the specific syntax I used to install all of this different software as most of it was simply installed using the default apt-get method. 
+* Software installation requisites and sources are always changing, and for this reason I would be wary of using the specific syntax I used, but for documentations' sake I've included the exact syntax I used to install these packages (most of it was simply installed using the default apt-get method or via pip). 
+`(base) user@hostname:~$ conda activate preproc`
+`(preproc) user@hostname:~$ pip install python-opencv`
+(preproc) user@hostname:~$
+(preproc) user@hostname:~$
+(preproc) user@hostname:~$
+(preproc) user@hostname:~$
+(preproc) user@hostname:~$
+
