@@ -33,19 +33,18 @@ except:
 def developTrainingData(imgSize):
     # iterate through the different types of pieces (folders)
     for piece in brickTypes:
-        #define path to training images
+        #define path to training images, and combine it with the specific piece we are going to preprocess
         imgLoc = os.path.join(folderPath,piece) 
-	# now we need to retrieve the classification of piece associated
-        classification = brickTypes.index(piece)
         #define the unique file structure for the specific piece
         pieceFilePath = "../PreppedJPGs/"+piece
-        #define the folder path to save image to
+        #define the folder path to save image to, once again we are going to use the try loop to avoid errors coming from creating repeated folders. 
         try: 
              os.mkdir(pieceFilePath)
         except:
              pass
+        # Just so we know which piece is being processed while the loading bar is going, I am inserting a print statement. 
         print("Processing Images for: ",piece)
-        #go through each category and resize and recolor each image, before exporting it using cv2.imwrite()
+        #go through each category and resize and recolor each image within that piece folder, before exporting it using cv2.imwrite()
         for picture in tqdm(os.listdir(imgLoc)): 
                 #convert to grayscale array prior to resizing, use os.path.join() to find the correct path. 
                 grayArray = cv2.imread(os.path.join(imgLoc,picture) ,cv2.IMREAD_GRAYSCALE)
