@@ -6,4 +6,8 @@
 
 [MindMup Outline](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/LEGOMLIDoutline.docx)
 
+[Capstone Final Paper](https://docs.google.com/document/d/1Cn2FWHhOaXqsPK3OzCZc2vETlymOYC1fSxOl3HmII-8/edit?usp=sharing)
+
 [Project 1: Table of Contents](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-1:-Table-of-Contents)
+
+[Project 2: Table of Contents](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-2:-Table-of-Contents)
