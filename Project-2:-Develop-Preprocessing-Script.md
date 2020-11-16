@@ -24,7 +24,7 @@ except:
     pass
 ```
 
-## Resizing and Recoloring Images 
+## Resizing, Recoloring, and Saving Images 
 * Initially, we are going to define an image width and height of 150px. This may change as the project evolves:\
 `imgSize = 150`
 
