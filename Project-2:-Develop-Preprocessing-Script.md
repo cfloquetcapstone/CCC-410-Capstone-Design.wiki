@@ -17,7 +17,7 @@ for imgLoc in folderPath.iterdir():
 * Now it's time to create the directory we will be saving our files into, we will be using the cv2.imsave function to store all of our processed images, and since this doesn't create new directories while saving we will need to create them prior to doing the actual image processing using os.mkdir():
 ```
 # The reason I use a try/except loop here is because if the directory already exists, 
-# it will throw an error, which we don't need to acknowledge or having clunking up our code running. 
+# it will throw an error, which we don't want, to keep up our code running well. 
 try:
     os.mkdir("../PreppedJPGs")
 except:
