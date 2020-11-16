@@ -14,7 +14,7 @@ for imgLoc in folderPath.iterdir():
 * We can see the total number of brick types that we have in our folder by issuing the following command:\
 `brickTypeCount = len(brickTypes)`
 
-* Now it's time to create the directory we will be saving our files into, we will be using the cv2.imsave function to store all of our processed images, and since this doesn't create new directories while saving we will need to create them prior to doing the actual image processing using os.mkdir():
+* Now it's time to create the directory we will be saving our files into, we will be using the cv2.imwrite() function to store all of our processed images, and since this doesn't create new directories while saving we will need to create them prior to doing the actual image processing using os.mkdir():
 ```
 # The reason I use a try/except loop here is because if the directory already exists, 
 # it will throw an error, which we don't want, to keep up our code running well. 
@@ -23,6 +23,52 @@ try:
 except:
     pass
 ```
+
+## Resizing and Recoloring Images 
+* Initially, we are going to define an image width and height of 150px. This may change as the project evolves:\
+`imgSize = 150`
+
+* We are going to create a function that imports this imgSize variable called "developTrainingData":\
+```
+def developTrainingData(imgSize):
+    # iterate through the different types of pieces (folders)
+    for piece in brickTypes:
+        #define path to training images
+        imgLoc = os.path.join(folderPath,piece) 
+	# now we need to retrieve the classification of piece associated
+        classification = brickTypes.index(piece)
+        #define the unique file structure for the specific piece
+        pieceFilePath = "../PreppedJPGs/"+piece
+        #define the folder path to save image to
+        try: 
+             os.mkdir(pieceFilePath)
+        except:
+             pass
+        print("Processing Images for: ",piece)
+        #go through each category and resize and recolor each image, before exporting it using cv2.imwrite()
+        for picture in tqdm(os.listdir(imgLoc)): 
+                #convert to grayscale array prior to resizing, use os.path.join() to find the correct path. 
+                grayArray = cv2.imread(os.path.join(imgLoc,picture) ,cv2.IMREAD_GRAYSCALE)
+                #resize the image according to passed 'imgSize' variable we passed as an argument. 
+                resizedArray = cv2.resize(grayArray, (imgSize, imgSize)) 
+                #define the more specific ID file path
+                idFilePath = os.path.join(pieceFilePath, str(picture))
+                #export as JPG image to the correct file path
+                cv2.imwrite(idFilePath, resizedArray)
+               
+developTrainingData(imgSize)
+```
+
+
+
+
+
+
+
+
+
+
+
 
 
 
