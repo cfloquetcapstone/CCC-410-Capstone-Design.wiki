@@ -8,4 +8,10 @@
 
 ## History
  - Very few people have tried and succeeded on this project with this specific application in the way that I would like to. 
- - While I was performing very rudementary research prior to proposing the capstone I stumbled upon [a website](https://jacquesmattheij.com/sorting-two-metric-tons-of-lego/) by 
+ - While I was performing very rudimentary research prior to proposing the capstone I stumbled upon [a website](https://jacquesmattheij.com/sorting-two-metric-tons-of-lego/) by Jacques Mattheij. He lays out a similar situation that I found myself in, and has some very good ideas to navigate the hurdles that I've seen other DIYs struggle with in the past. This was published around the year 2017, but makes no mention of TensorFlow (which is the open source machine learning package released by Google in early 2017). 
+ - Tensorflow is really the brains and the braun of this project, and without something like this becoming open source with the amount of documentation and support it has I really don't think it would be at all possible to complete.
+ - Initially developed for internal use by the Google Brain team in the early 2010's, they released it to the public in 2015 with a second, much more fleshed out version coming in early 2017. 
+ - As with most machine learning projects, I will be standing on the shoulders of the giants that preceded me, but if I can garner some real knowledge on how ML works in relation to other important technologies this capstone will have done it's job. 
+
+
+
