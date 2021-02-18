@@ -24,3 +24,5 @@
 
 [Project 3: Training Algorithm Program Parameters](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Training-TensorFlow-Algorithm)
 
+[Project 3: Live Demo](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Live-Demo)
+
