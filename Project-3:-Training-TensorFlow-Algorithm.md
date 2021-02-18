@@ -1,5 +1,5 @@
 ## Training Algorithm Parameters:
- - There are quite literally thousands of parameters that machine learning/image recognition programs are able to consider when developing their own algorithms, these are the ones I found most important when working with the public train.py file: 
+ - There are quite literally thousands of parameters that machine learning/image recognition programs are able to consider when developing their own algorithms, these are the ones I found to be useful, and most important when working with the public train.py file: 
 
 `--image-dir`: Defines the directory holding the folders of images, with each folder name being the ID of that image, and the contents being used to train for that ID. \
 `tfhub_module:`: Specifies the TFHub module that we will be using for training. In my case I decided to use mobilenet, largely because of my limited hardware resources. \
