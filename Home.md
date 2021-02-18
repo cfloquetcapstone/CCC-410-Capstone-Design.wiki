@@ -19,3 +19,5 @@
 ## Spring Semester:
 
 [Week 2 Reflection (2/7)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-2-Reflection)
+
+[Project 3: Image Capture & Crop on Raspberry Pi](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Image-Capture-Crop-on-Raspberry-Pi)
