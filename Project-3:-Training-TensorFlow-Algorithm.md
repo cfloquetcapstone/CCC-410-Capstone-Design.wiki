@@ -1,5 +1,6 @@
 ## Training Algorithm Parameters:
  - There are quite literally thousands of parameters that machine learning/image recognition programs are able to consider when developing their own algorithms, these are the ones I found to be useful, and most important when working with the public train.py file: 
+ - The public retrain.py (called gistfile1.py) is [linked here](https://gist.github.com/AlejoCR/4c147e83894e51b757884bd872222f0b), and the public imageMatch python script can be [found here](https://gist.github.com/AlejoCR/ae1339c47e71814fcd84663607ba8df6#file-label_image-py). 
 
 `--image-dir`: Defines the directory holding the folders of images, with each folder name being the ID of that image, and the contents being used to train for that ID. \
 `tfhub_module:`: Specifies the TFHub module that we will be using for training. In my case I decided to use mobilenet, largely because of my limited hardware resources. \
