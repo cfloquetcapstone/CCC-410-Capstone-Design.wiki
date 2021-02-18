@@ -5,7 +5,8 @@
 `pi@raspberry:~ $ sudo apt-get install python-opencv`
 
 ## Capturing Images using a modified Autofocus.py:
- - The vast majority of the program has remained unchanged, but I added important functionality that allows me to choose how many images will be taken for a certain piece, as well as the ID of the piece being photographed. 
+ - The vast majority of the program has remained unchanged, but I added important functionality that allows me to choose how many images will be taken for a certain piece, as well as the ID of the piece being photographed.
+ - I have also committed this file to the code section for practicalities sake, if you'd prefer me to just put my commented code in there from here on out to avoid unnessecary scrolling I will happily do so. 
 ```
 import cv2 #sudo apt-get install python-opencv
 import numpy as py
@@ -119,3 +120,4 @@ for picture in range(0,count):
                 #save the cropped image using the defined file path and name. 
                 cv2.imwrite(filename, cropped)
 ```
+ - Once the images are captured, they can be easily sent to the Ubuntu Desktop using SCP. Like I mentioned above, in my next project I will be adding passwordless SSH between the two hosts so that I can automatically forward any images captured on the Pi for processing and storage on the desktop. 
