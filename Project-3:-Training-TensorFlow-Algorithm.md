@@ -4,7 +4,7 @@
 `--image-dir`: Defines the directory holding the folders of images, with each folder name being the ID of that image, and the contents being used to train for that ID. \
 `tfhub_module:`: Specifies the TFHub module that we will be using for training. In my case I decided to use mobilenet, largely because of my limited hardware resources. \
 `--random_crop:` This randomly crops slices of the images out, which seems counterintuitive but apparently improves the accuracy of the model as a whole. I kept this low at a level of 5. \
-`--random_brightness:` Similar to random crop, this adds in random brightness to the trained model to account for the light fluctuations that we may see when comparing future images. \ 
+`--random_brightness:` Similar to random crop, this adds in random brightness to the trained model to account for the light fluctuations that we may see when comparing future images.  \
 `--random_scale:` This is mainly used to polish the model, and to improve accuracy above 95-96% which isn't necessarily important right now, but will be down the line. \
 `--flip_left_right:` This basically flips the images using for training on their axis to account for any reverse images that may be submitted for recognition. Unlikely for our scenario but I'm keeping it in as it does improve accuracy for the very fringe cases. \
 `--summaries_dir:` Since we downloaded and are using mobilenetv2 for our training algorithm, we will simply link the folder for mobilenetv2 here. \
