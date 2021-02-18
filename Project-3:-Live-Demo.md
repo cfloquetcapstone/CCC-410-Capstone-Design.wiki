@@ -1,0 +1,1 @@
+[Link to Screencastify Demo](https://drive.google.com/file/d/1lygY0vs1_Cyh2pPaM1RGWS-csJ6bO6js/view) of Simple Image Classification
