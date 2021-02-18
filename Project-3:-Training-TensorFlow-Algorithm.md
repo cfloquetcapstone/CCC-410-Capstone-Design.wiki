@@ -9,6 +9,6 @@
 `--flip_left_right:` This basically flips the images using for training on their axis to account for any reverse images that may be submitted for recognition. Unlikely for our scenario but I'm keeping it in as it does improve accuracy for the very fringe cases. \
 `--summaries_dir:` Since we downloaded and are using mobilenetv2 for our training algorithm, we will simply link the folder for mobilenetv2 here. \
 `--learning-rate` Very important! Low learning rates take significantly longer, but produce much more refined and accurate training models. We want to keep this below 0.05. \
-`--how_many_training_steps:` This outlines how many steps the training algorithm should take before stopping and outputting to .pbtxt. Bare minimum should be 100 and to get an accurate model you probably want more like 4000-5000. \ 
+`--how_many_training_steps:` This outlines how many steps the training algorithm should take before stopping and outputting to .pbtxt. Bare minimum should be 100 and to get an accurate model you probably want more like 4000-5000. \
 `--output_graph:` Very important, this allows us to save the trained data in a .pbtxt file to be used by our guessing program later on. Completely illegible and gibberish. \
 `--output_labels:` Defines a .txt file to store the labels for the folders being read and trained with. Extremely important for making correct matches, stored in plaintext. \
