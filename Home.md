@@ -26,3 +26,4 @@
 
 [Project 3: Presentation & Live Demo](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Presentation-&-Live-Demo)
 
+[Project 3 - Reflection & Lessons Learned](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Reflection-&-Progress)
