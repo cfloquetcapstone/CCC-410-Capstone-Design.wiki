@@ -39,3 +39,5 @@
 [Targets and Outcomes](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3:-Targets-and-Outcomes)
 
 [Updating PreProc2.py](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3:-Updating-PreProc.py)
+
+[Presentation & Slides](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3:-Presentation-and-Slides)
