@@ -16,8 +16,25 @@
  - The real hero of this sprint is the author of  [this article](https://www.kaggle.com/pacogarciam3/lego-set-object-recognition-example/log) on Kaggle.com, who did a terrific write up on how we are able to extract the differential colors between the background and test image of an object. 
  - Additionally, it worked well with the existing script because it only requires cv2, numpy, os, and matplotlib to be imported, which they already were. 
  - I also finally broke down and downloaded Visual Studio for Ubuntu, which after using for a while is a terrific IDE and I should have used it for many other things as well!\
+ - Below is one of the key functions I learned about, which is a function that computes the absolute value for the difference of each pixel between two images, which is exactly what we are looking for here: 
 ```
-    
+   #calculate the difference between background and foreground
+   diff_gray=cv2.absdiff(img_bg_gray,img_gray)
+   # We are adding gausian blur for smoothness
+   diff_gray_blur = cv2.GaussianBlur(diff_gray,(5,5),0)
+```
+ - Now we need to apply thresholding to the image, which lets an algorithm decide to place pixels in the background or foreground, effectively killing all background noise. 
+```
+   # find otsu's threshold value with OpenCV function
+   ret, img_tresh = cv2.threshold(diff_gray_blur,0,255,cv2.THRESH_BINARY+cv2.THRESH_OTSU)
+```
+ - Finally lets define the contours of the edges of the lego piece that we want to capture:
+```
+   # find contours and store them in an arr_cnt
+   arr_cnt = cv2.findContours(img_tresh, cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
+```
+ - Later on in the program, this below is shown a quick snippet of how we actually bound and crop the piece out of the image. It's also important to note that I added a cushion of 5px to each side to account for any inaccurate crops that the algorithm may do. 
+```
   # it might be possible we have more than 1 validcontour, iterating through them here
   # if there is zero contours, this most likely will error out
   img_withrectangle=img_example.copy()
