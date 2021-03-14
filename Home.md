@@ -16,8 +16,10 @@
 
 [Project 2: Table of Contents](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-2:-Table-of-Contents)
 
-## Spring Semester:
+## Spring Semester: 
 
+### Project 3 
+ 
 [Week 2 Reflection (2/7)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-2-Reflection)
 
 [Project 3: Image Capture & Crop on Raspberry Pi](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Image-Capture-Crop-on-Raspberry-Pi)
@@ -29,5 +31,7 @@
 [Project 3 - Reflection & Lessons Learned](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Project-3:-Reflection-&-Progress)
 
 [Week 5 Reflection (2/28)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-5-Reflection-(2-28))
+
+### Sprint 2.3 
 
 [Week 6 Reflection 3/6](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-6-Reflection)
