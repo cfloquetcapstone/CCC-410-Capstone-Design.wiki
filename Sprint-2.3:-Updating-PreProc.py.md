@@ -4,8 +4,8 @@
  - I found one relatively cheap on Amazon and got it less than a week after ordering it. 
  - Here is a picture of an arbitrary brick with the background, compared with the returned .jpg after the cropping and processing:
 
-<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/4.3666white.jpg" height=200" width="200" ></a>
-<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/4.3666whiteDIff.jpg" height="200" width="200" ></a>
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/4.3666white.jpg" height="250" width="250" ></a>
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/4.3666whiteDIff.jpg" height="250" width="250" ></a>
 
  - This is a major breakthrough, and will allow for immensely more accurate background images by essentially eliminating any background noise. 
 
