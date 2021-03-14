@@ -35,3 +35,5 @@
 ### Sprint 2.3 
 
 [Week 6 Reflection 3/6](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-6-Reflection)
+
+[Targets and Outcomes](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3:-Targets-and-Outcomes)
