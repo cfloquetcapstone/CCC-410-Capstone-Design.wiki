@@ -43,3 +43,6 @@
 [Presentation & Slides](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3:-Presentation-and-Slides)
 
 [Week 7 Reflection](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-2.3-Reflection:) 
+
+### Sprint 3.1 
+[Sprint 3.1: Expand Data Collection, Test Accuracy, Implement API](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-3.1:-Deliverable,-Objectives,-and-Tasks)
