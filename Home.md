@@ -50,3 +50,6 @@
 [Week 8 Reflection (3/21)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-8-Reflection-(3-21))
 
 [Week 9 Reflection (3/28)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-9-Reflection-(3-29))
+
+### Sprint 3.2
+[Sprint Update Meeting (3/31)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/3.2-Sprint-Update-Meeting)
