@@ -53,3 +53,5 @@
 
 ### Sprint 3.2
 [Sprint Update Meeting (3/31)](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/3.2-Sprint-Update-Meeting)
+
+[Organization Script Overview & Imports ](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Organization-Python-Script)
