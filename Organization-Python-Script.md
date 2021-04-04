@@ -20,3 +20,7 @@
 
 ### Code
  - Fully commented code (organize.py) is available within the code uploads section [linked here](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/organize.py)
+
+## Resources Used:
+ - [Stack Overflow](https://stackoverflow.com/questions/430079/how-to-split-strings-into-text-and-number)
+ - [Python Docs - High Level File Operations](https://docs.python.org/3/library/shutil.html)
