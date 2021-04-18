@@ -29,6 +29,8 @@
  - Unfortunately the accuracy did not improve, and I actually ran into the same overfitting issue that I had before I started doing the OpenCV cropping.
  - At this point I decided I needed to find another data set that I could either replace or meld with my own to improve the accuracy of my algorithm.  
  - That is what led me to [this dataset I found on Kaggle](https://www.kaggle.com/joosthazelzet/lego-brick-images) that I promptly downloaded and submitted to my own preprocessing script to remove duplicates and bad pictures. 
+ - After cleaning and preparing the new dataset, I uploaded it (about 4500 images in total) to my shared gdrive for more permanent storage. 
+ - I'm feeling much more confident about the accuracy of this model simply because the amount of images they used (150-200 pictures) for each piece should really help improve the accuracy. 
 
 ### Testing the New Data:
  - The first test of the new data went extremely well, with 95% confidence
