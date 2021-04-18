@@ -67,3 +67,7 @@
 [Sprint 4.1 Deliverable, Objectives, Tasks](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-4.1:-Deliverable,-Objectives-&-Tasks)
 
 [Week 11 Reflection](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-11-Reflection)
+
+[Trials and Tribulations of DataGen](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Trials-&-Tribulations-of-Proper-Datagen)
+
+[Week 12 Reflection]()
