@@ -70,4 +70,4 @@
 
 [Trials and Tribulations of DataGen](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Trials-&-Tribulations-of-Proper-Datagen)
 
-[Week 12 Reflection]()
+[Week 12 Reflection](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-12-Reflection)
