@@ -10,4 +10,7 @@
  - After slightly modifying my preproc2.py I reuploaded that script as preproc-nodiff-squarecrop.py, to keep the older one incase I needed it for something. 
  - What this new script does is basically alters the color scheme where it no longer converts to the subtracted (greyscale) color and instead keeps it's original color in the image. 
  - This script also detects whenever it recognizes two or zero objects in the image, and removes those images rather than saves them with the others. This will save me lots of time in the data cleaning phase. 
-![original](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/2.3001bgray_original.jpg)
+
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/2.3001bgray_original.jpg" height="250" width="250" ></a>
+
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/2.3001bgray.jpg" height="250" width="250" ></a>
