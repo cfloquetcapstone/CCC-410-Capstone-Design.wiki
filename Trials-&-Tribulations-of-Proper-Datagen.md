@@ -22,3 +22,19 @@
 
 <a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/2.3001bgray_original.jpg" height="250" width="250" ></a>
 <a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/2.3001bgray_Square.jpg" height="250" width="250" ></a>
+
+ - This seems like a very small fix when comparing the two images, but to me it seemed like it could make a big difference across the span of thousands of images. 
+
+### Results of Troubleshooting & Decision to Import
+ - Unfortunately the accuracy did not improve, and I actually ran into the same overfitting issue that I had before I started doing the OpenCV cropping.
+ - At this point I decided I needed to find another data set that I could either replace or meld with my own to improve the accuracy of my algorithm.  
+ - That is what led me to [this dataset I found on Kaggle](https://www.kaggle.com/joosthazelzet/lego-brick-images) that I promptly downloaded and submitted to my own preprocessing script to remove duplicates and bad pictures. 
+
+### Testing the New Data:
+ - The first test of the new data went extremely well, with 95% confidence
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/accuracy.png" height="250" width="350" ></a>
+
+ - The second one was accurate in its prediction, but had very low confidence compared to the first one. I will need to investigate to see about fixing this bug. 
+<a href="url"><img src="https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/blob/master/accuracy2.png" height="250" width="350" ></a>
+
+
