@@ -15,6 +15,15 @@ cfloquet@cfloquet-desktop:~/Documents$ sudo yum update -y
 cfloquet@cfloquet-desktop:~/Documents$ mkdir bricklink_api 
 ```
  - Now we can open up Visual Studio Code and use [CTRL-K] + [CTRL-O] to open up the newly created `bricklink_api` folder wherever you created it. 
- - I copied a user's sample config [they uploaded to GitHub](https://github.com/BrickBytes/bricklink_api/blob/master/bricklink_api/auth.sample.json) and saved it as my own `auth.sample.json` before copying it and creating a new `auth.json`
+ - I copied a user's sample config [they uploaded to GitHub](https://github.com/BrickBytes/bricklink_api/blob/master/bricklink_api/auth.sample.json) and saved it as my own `auth.sample.json` before copying it and creating a new `auth.json`:
+```
+{
+  "ConsumerKey"   : "here",
+  "ConsumerSecret": "here",
+  "TokenValue"    : "here",
+  "TokenSecret"   : "here"
+}
+```
+
 
 cfloquet@cfloquet-desktop:~/Documents/bricklink_api$
