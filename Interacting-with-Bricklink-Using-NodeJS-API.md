@@ -8,3 +8,13 @@
  - If you have not already installed it, **be sure to download Visual Studio Code** on whatever platform you will be running this on, in my case it is the Ubuntu 18.04 desktop. 
 
 ## Begin Install:
+ - This guide will go over the installation & configuration of the BrickLink API using Python and OAuth on Ubuntu 18.04, and not cover any commands to use on any other distros or platforms. 
+ - Let's grab an update and make a directory to store our API files in. 
+```
+cfloquet@cfloquet-desktop:~/Documents$ sudo yum update -y
+cfloquet@cfloquet-desktop:~/Documents$ mkdir bricklink_api 
+```
+ - Now we can open up Visual Studio Code and use [CTRL-K] + [CTRL-O] to open up the newly created `bricklink_api` folder wherever you created it. 
+ - I copied a user's sample config [they uploaded to GitHub](https://github.com/BrickBytes/bricklink_api/blob/master/bricklink_api/auth.sample.json) and saved it as my own `auth.sample.json` before copying it and creating a new `auth.json`
+
+cfloquet@cfloquet-desktop:~/Documents/bricklink_api$
