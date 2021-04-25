@@ -6,7 +6,7 @@
 
 ### Sprint Objectives:
  - Ultimately I really needed to get a high level of accuracy on the pieces and data I was using to train and test with. If I was unable to do this, than I was at risk of not having a working deliverable for my capstone which would have been a tremendous disappointment. 
- - After I achieved a satisfactory level of accuracy (95-98% confidence shown) I began working on learning NodeJS to interact with the Bricklink API.
+ - After I achieved a satisfactory level of accuracy (95-98% confidence shown) I wanted to begin working on learning NodeJS to interact with the Bricklink API.
 
 
 ### Project Board:
