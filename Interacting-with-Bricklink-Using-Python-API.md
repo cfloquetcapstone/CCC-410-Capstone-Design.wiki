@@ -28,7 +28,7 @@ cfloquet@cfloquet-desktop:~/Documents$ mkdir bricklink_api
  - Now just copy the values for your consumer key & secret as well as your token value & secret found on your BrickLink user information & access token form, shown below:
  - ** insert image **
 ### Install BrickLink API:
- - Now that we have our `auth.json` file setup we can install the BrickLink API module from GitHub using `pip`: 
+ - Now that we have our `auth.json` file setup we can install a [BrickLink API module](https://github.com/BrickBytes/bricklink_api) created by BrickBytes from GitHub using `pip`: 
  ```
 cfloquet@cfloquet-desktop:~/Documents/bricklink_api$ sudo pip install git+git://github.com/BrickBytes/bricklink_api.git@master
 ## As future updates come out, we can fetch the latest version using the command below:
