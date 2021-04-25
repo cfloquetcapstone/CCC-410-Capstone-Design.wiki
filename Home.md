@@ -78,4 +78,7 @@
 
 [Sprint 4.3 Deliverable, Objectives, & Tasks](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-4.3-Deliverables,-Objectives,-&-Tasks)
 
+[Sprint 4.3 Demonstration & Slide Deck](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-4.3:-Demo-&-Presentation)
+
 [Week 13 Reflection](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Week-13-Reflection)
+
