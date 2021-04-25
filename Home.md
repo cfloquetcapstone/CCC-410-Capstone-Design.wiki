@@ -76,6 +76,6 @@
 
 [Interacting with BrickLink using Python API](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Interacting-with-Bricklink-Using-Python-API)
 
-[Sprint 4.3 Deliverable, Objectives, & Tasks]
+[Sprint 4.3 Deliverable, Objectives, & Tasks](https://github.com/cfloquetcapstone/CCC-410-Capstone-Design/wiki/Sprint-4.3-Deliverables,-Objectives,-&-Tasks)
 
 [Week 13 Reflection]
